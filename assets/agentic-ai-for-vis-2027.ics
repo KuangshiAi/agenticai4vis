@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agentic AI for VIS//PacificVis 2027 Workshop//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:b24db036-a0ee-44cd-b45e-36e828b5818a
+DTSTAMP:20261230T200000Z
+DTSTART:20270419T000000Z
+DTEND:20270419T030000Z
+SUMMARY:Agentic AI for VIS — IEEE PacificVis 2027 Workshop
+LOCATION:Busan\, South Korea
+DESCRIPTION:Half-day workshop with a keynote and four invited talks.\n
+ Program subject to change.\nhttps://pacificvis2027.github.io/
+ contribute/workshops/
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
